@@ -1,7 +1,5 @@
 # python-sum-of-digits-even
 
-# Python program to display all integers from 100 to 200 whose sum of digits is even
-
 for i in range(100, 201):  # Include 200
     num = i
     total = 0
